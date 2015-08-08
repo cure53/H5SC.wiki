@@ -3,6 +3,8 @@ Named Character References in URLs
 
 Modern browsers turn HTML5 named character references into ASCII when used in URLs. This can be useful for bypasses and needs to be documented.
 
+List of character references: https://developers.whatwg.org/named-character-references.html#named-character-references
+
 **Example:** 
 
 ```html
