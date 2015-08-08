@@ -5,7 +5,7 @@ Modern browsers turn HTML5 named character references into ASCII when used in UR
 
 List of character references: https://developers.whatwg.org/named-character-references.html#named-character-references
 
-**Example:** 
+**Examples:** 
 ```html
 This sends you to //fi.org/ 
 <a href="&sol;&sol;&filig;.org">CLICKME</a>
