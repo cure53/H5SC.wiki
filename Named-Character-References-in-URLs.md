@@ -10,7 +10,7 @@ This sends you to //fi.org/
 <a href="&sol;&sol;&filig;.org">CLICKME</a>
 
 Now, even better - guess where that sends you to?
-<a href="&sol;&sol;&Gopf;&Oscr;&order;&gscr;&Laplacetrf;.&complexes;&ofr;&Mellintrf;">CLICKME</a>
+<a href="&sol;&sol;&Gopf;&Oscr;&order;&gscr;&Laplacetrf;&ee;.&complexes;&ofr;&Mellintrf;">CLICKME</a>
 ```
 
 Firefox 39
