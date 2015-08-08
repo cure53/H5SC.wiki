@@ -468,7 +468,7 @@ Note that things in MSIE / Edge are a bit weird. Because the DOM doesn't actuall
 **Example:**
 
 ```html
-<a href="//&Afr;.org">&amp;Afr;</a>
+<a href="//&Afr;.org">CLICKME</a>
 
 // document.links[0].href shows "http://𝔄.org/"
 // But once you click the link, you'll be sent to "a.org"
