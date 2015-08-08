@@ -520,12 +520,14 @@ Note that we use `.org` as default TLD here
 ⒙ resolves to http://abc18.org/
 ⒚ resolves to http://abc19.org/
 ⒛ resolves to http://abc20.org/
-。 resolves to http://abc.org/
-㏇ resolves to http://abcco.org/
-︒ resolves to http://abc.org/
-﹒ resolves to http://abc.org/
-． resolves to http://abc.org/
-｡ resolves to http://abc.org/
+
+abc。 resolves to http://abc.org/
+abc㏇ resolves to http://abcco.org/
+abc︒ resolves to http://abc.org/
+abc﹒ resolves to http://abc.org/
+abc． resolves to http://abc.org/
+abc｡ resolves to http://abc.org/
+
 abc․ resolves to http://abc.org/
 abc⒈ resolves to http://abc1.org/
 abc⒉ resolves to http://abc2.org/
@@ -547,12 +549,6 @@ abc⒘ resolves to http://abc17.org/
 abc⒙ resolves to http://abc18.org/
 abc⒚ resolves to http://abc19.org/
 abc⒛ resolves to http://abc20.org/
-abc。 resolves to http://abc.org/
-abc㏇ resolves to http://abcco.org/
-abc︒ resolves to http://abc.org/
-abc﹒ resolves to http://abc.org/
-abc． resolves to http://abc.org/
-abc｡ resolves to http://abc.org/
 ```
 
 Chrome 44
