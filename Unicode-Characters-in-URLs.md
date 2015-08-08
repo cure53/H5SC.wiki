@@ -17,6 +17,7 @@ This will fetch payload from //14.rs
 ``` 
 
 **Special case TLDs**
+
 Note that Chrome disabled generating a dot (.) from Unicode. The code points below work in Firefox and MSIE. Scroll down to see more special cases on how to generate a dot (.).
 ```
 ⒈org resolves to http://1.org/
