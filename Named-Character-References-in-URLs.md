@@ -3,14 +3,19 @@ Named Character References in URLs
 
 Modern browsers turn HTML5 named character references into ASCII when used in URLs. This can be useful for bypasses and needs to be documented.
 
-Example: 
+**Example:** 
 
 ```html
-<a href="&sol;&sol;&filig;.org"></a> < resolves to //fi.org/ 
-``
+<a href="&sol;&sol;&filig;.org">CLICKME</a> < resolves to //fi.org/ 
+
+Or, even better - guess where that resolves to?
+
+<a href="&sol;&sol;&Gopf;&Oscr;&order;&gscr;&Laplacetrf;.&complexes;&Opf;&Mellintrf;">CLICKME</a>
+```
 
 Firefox 39
 ===
+```
 &sol;&sol;&Afr; resolves to http://a.org/
 &sol;&sol;&afr; resolves to http://a.org/
 &sol;&sol;&Aopf; resolves to http://a.org/
@@ -224,10 +229,11 @@ Firefox 39
 &sol;&sol;&zopf; resolves to http://z.org/
 &sol;&sol;&Zscr; resolves to http://z.org/
 &sol;&sol;&zscr; resolves to http://z.org/
-undefined
+```
 
 Chrome 44: 
 ===
+```
 &sol;&sol;&Afr; resolves to http://a.org/
 &sol;&sol;&afr; resolves to http://a.org/
 &sol;&sol;&Aopf; resolves to http://a.org/
@@ -441,17 +447,22 @@ Chrome 44:
 &sol;&sol;&zopf; resolves to http://z.org/
 &sol;&sol;&Zscr; resolves to http://z.org/
 &sol;&sol;&zscr; resolves to http://z.org/
+```
 
 MSIE11 / Edge
 ===
+```
 &sol;&sol;&fjlig; resolves to http://fj.org/
+```
+Wait. that is all? No. 
 
-Note that things in MSIE / Edge are a bit weird. Because the DOM doesn't actually reflect the ASCII URL but still shows the Unicode value. But once the URL is actually being used (a link being clicked, a script being fetched) the ASCII value is used nevertheless.
+Note that things in MSIE / Edge are a bit weird. Because the DOM doesn't actually reflect the ASCII URL but still shows the Unicode value! But once the URL is actually being used (a link being clicked, a script being fetched) the ASCII value is used nevertheless.
 
-Example:
+**Example:**
 
 ```html
 <a href="//&Afr;.org">&amp;Afr;</a>
 
 // document.links[0].href shows "http://𝔄.org/"
 // But once you click the link, you'll be sent to "a.org"
+```
