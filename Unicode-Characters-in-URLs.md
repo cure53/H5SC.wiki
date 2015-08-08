@@ -656,3 +656,15 @@ Chrome 44
 
 MSIE11 / Egde
 ===
+
+
+Things in MSIE / Edge are a bit weird and the DOM is not honest. Because it doesn't actually reflect the ASCII URL but still shows the Unicode value! But once the URL is actually being used (a link being clicked, a script being fetched) the ASCII value is used nevertheless.
+
+**Example:**
+
+```html
+<a href="//℡.org">CLICKME</a>
+
+// document.links[0].href shows "http://℡.org/"
+// But once you click the link, you'll be sent to "tel.org"
+```
