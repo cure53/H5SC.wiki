@@ -6,11 +6,11 @@ Modern browsers turn HTML5 named character references into ASCII when used in UR
 **Example:** 
 
 ```html
-<a href="&sol;&sol;&filig;.org">CLICKME</a> < resolves to //fi.org/ 
+This sends you to //fi.org/ 
+<a href="&sol;&sol;&filig;.org">CLICKME</a>
 
-Or, even better - guess where that resolves to?
-
-<a href="&sol;&sol;&Gopf;&Oscr;&order;&gscr;&Laplacetrf;.&complexes;&Opf;&Mellintrf;">CLICKME</a>
+Now, even better - guess where that sends you to?
+<a href="&sol;&sol;&Gopf;&Oscr;&order;&gscr;&Laplacetrf;.&complexes;&ofr;&Mellintrf;">CLICKME</a>
 ```
 
 Firefox 39
