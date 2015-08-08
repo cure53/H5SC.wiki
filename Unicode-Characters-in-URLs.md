@@ -16,7 +16,7 @@ This will fetch payload from //14.rs
 
 **Special case TLDs**
 ```
-Note that Chrome disabled generating a dot (.) from Unicode. The code points below work in Firefox and MSIE. 
+Note that Chrome disabled generating a dot (.) from Unicode. The code points below work in Firefox and MSIE. Scroll down to see more special cases on how to generate a dot (.).
 
 ⒈org resolves to http://1.org/
 ⒉org resolves to http://2.org/
@@ -43,6 +43,7 @@ Note that Chrome disabled generating a dot (.) from Unicode. The code points bel
 
 Firefox 39
 ===
+Note that we use `.org` as default TLD here
 ```
 &#153; resolves to http://tm.org/
 ª resolves to http://a.org/
@@ -473,8 +474,88 @@ Firefox 39
 ｚ resolves to http://z.org/
 ```
 
+**Generate Dots in Firefox**
+```
+⒈ resolves to http://1.org/
+⒉ resolves to http://2.org/
+⒊ resolves to http://3.org/
+⒋ resolves to http://4.org/
+⒌ resolves to http://5.org/
+⒍ resolves to http://6.org/
+⒎ resolves to http://7.org/
+⒏ resolves to http://8.org/
+⒐ resolves to http://9.org/
+⒑ resolves to http://10.org/
+⒒ resolves to http://11.org/
+⒓ resolves to http://12.org/
+⒔ resolves to http://13.org/
+⒕ resolves to http://14.org/
+⒖ resolves to http://15.org/
+⒗ resolves to http://16.org/
+⒘ resolves to http://17.org/
+⒙ resolves to http://18.org/
+⒚ resolves to http://19.org/
+⒛ resolves to http://20.org/
+㏇ resolves to http://co.org/
+․ resolves to http://abc.org/
+⒈ resolves to http://abc1.org/
+⒉ resolves to http://abc2.org/
+⒊ resolves to http://abc3.org/
+⒋ resolves to http://abc4.org/
+⒌ resolves to http://abc5.org/
+⒍ resolves to http://abc6.org/
+⒎ resolves to http://abc7.org/
+⒏ resolves to http://abc8.org/
+⒐ resolves to http://abc9.org/
+⒑ resolves to http://abc10.org/
+⒒ resolves to http://abc11.org/
+⒓ resolves to http://abc12.org/
+⒔ resolves to http://abc13.org/
+⒕ resolves to http://abc14.org/
+⒖ resolves to http://abc15.org/
+⒗ resolves to http://abc16.org/
+⒘ resolves to http://abc17.org/
+⒙ resolves to http://abc18.org/
+⒚ resolves to http://abc19.org/
+⒛ resolves to http://abc20.org/
+。 resolves to http://abc.org/
+㏇ resolves to http://abcco.org/
+︒ resolves to http://abc.org/
+﹒ resolves to http://abc.org/
+． resolves to http://abc.org/
+｡ resolves to http://abc.org/
+abc․ resolves to http://abc.org/
+abc⒈ resolves to http://abc1.org/
+abc⒉ resolves to http://abc2.org/
+abc⒊ resolves to http://abc3.org/
+abc⒋ resolves to http://abc4.org/
+abc⒌ resolves to http://abc5.org/
+abc⒍ resolves to http://abc6.org/
+abc⒎ resolves to http://abc7.org/
+abc⒏ resolves to http://abc8.org/
+abc⒐ resolves to http://abc9.org/
+abc⒑ resolves to http://abc10.org/
+abc⒒ resolves to http://abc11.org/
+abc⒓ resolves to http://abc12.org/
+abc⒔ resolves to http://abc13.org/
+abc⒕ resolves to http://abc14.org/
+abc⒖ resolves to http://abc15.org/
+abc⒗ resolves to http://abc16.org/
+abc⒘ resolves to http://abc17.org/
+abc⒙ resolves to http://abc18.org/
+abc⒚ resolves to http://abc19.org/
+abc⒛ resolves to http://abc20.org/
+abc。 resolves to http://abc.org/
+abc㏇ resolves to http://abcco.org/
+abc︒ resolves to http://abc.org/
+abc﹒ resolves to http://abc.org/
+abc． resolves to http://abc.org/
+abc｡ resolves to http://abc.org/
+```
+
 Chrome 44
 ===
+Note that we use `.org` as default TLD here
 ```
 &#153; resolves to http://tm.org/
 ª resolves to http://a.org/
@@ -914,6 +995,14 @@ Chrome 44
 ｘ resolves to http://x.org/
 ｙ resolves to http://y.org/
 ｚ resolves to http://z.org/
+```
+
+**Generate Dots in Chrome**
+```
+abc。 resolves to http://abc.org/
+abc． resolves to http://abc.org/
+abc｡ resolves to http://abc.org/
+
 ```
 
 MSIE11 / Egde
