@@ -1004,7 +1004,7 @@ abc｡ resolves to http://abc.org/
 
 ```
 
-MSIE11 / Egde
+MSIE11 / Edge
 ===
 
 
