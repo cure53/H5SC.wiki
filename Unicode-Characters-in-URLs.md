@@ -1,4 +1,6 @@
-Modern browsers often convert Unicode characters in URLs to a best-fit mapped ASCII pendant. This is often useful to bypass filters and black-lists and needs to be documented.
+Modern browsers often convert Unicode characters in URLs to a mapped ASCII pendant. This is often useful to bypass filters and black-lists and needs to be documented.
+
+Mapping table: http://www.unicode.org/Public/idna/latest/IdnaMappingTable.txt
 
 **Example**
 ```html
