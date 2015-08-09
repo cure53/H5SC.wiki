@@ -1018,7 +1018,6 @@ Note that we use `.org` as default TLD here
 abc。 resolves to http://abc.org/
 abc． resolves to http://abc.org/
 abc｡ resolves to http://abc.org/
-
 ```
 
 MSIE11 / Edge
