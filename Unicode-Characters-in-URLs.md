@@ -551,6 +551,24 @@ abc⒚ resolves to http://abc19.org/
 abc⒛ resolves to http://abc20.org/
 ```
 
+**Ways to generate a dot**
+```
+&#133; at index 133 resolves to http://.../
+․ resolves to http://./
+‥ resolves to http://../
+… resolves to http://.../
+。 resolves to http://./
+㏂ resolves to http://a.m./
+㏇ resolves to http://co./
+㏘ resolves to http://p.m./
+︒ resolves to http://./
+︙ resolves to http://.../
+︰ resolves to http://../
+﹒ resolves to http://./
+． resolves to http://./
+｡ resolves to http://./
+```
+
 Chrome 44
 ===
 Note that we use `.org` as default TLD here
