@@ -1,4 +1,4 @@
-Modern browsers often convert Unicode characters in URLs to a mapped ASCII pendant. This is often useful to bypass filters and black-lists and needs to be documented.
+Modern browsers often convert Unicode characters in URLs to a mapped ASCII pendant. This is often useful to bypass filters and black-lists and needs to be documented. To use the characters shown below just copy & paste them.
 
 Mapping table: http://www.unicode.org/Public/idna/latest/IdnaMappingTable.txt
 
@@ -551,7 +551,7 @@ abc⒚ resolves to http://abc19.org/
 abc⒛ resolves to http://abc20.org/
 ```
 
-**Ways to generate a dot**
+**Additional ways to generate dots**
 ```
 &#133; at index 133 resolves to http://.../
 ․ resolves to http://./
