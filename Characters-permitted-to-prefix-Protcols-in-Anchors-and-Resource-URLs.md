@@ -75,11 +75,13 @@ If the HTML is later being modified using `innerHTML` or alike, more characters 
 <a href="javascript:123">&#6;</a>
 <a href="javascript:123">&#7;</a>
 <a href="javascript:123">&#8;</a>
-<a href="javascript:123">&#9;</a>
-<a href="javascript:123">&#10;</a>
+<a href="    javascript:123">&#9;</a>
+<a href="
+javascript:123">&#10;</a>
 <a href="javascript:123">&#11;</a>
 <a href="javascript:123">&#12;</a>
-<a href="javascript:123">&#13;</a>
+<a href="
+javascript:123">&#13;</a>
 <a href="javascript:123">&#14;</a>
 <a href="javascript:123">&#15;</a>
 <a href="javascript:123">&#16;</a>
